@@ -39,10 +39,10 @@ Ensure your directories are structured as follows before running the scripts:
 
 ## 🚀 How to Run the Program
 
-You must execute the scripts in the following order. All commands should be run from the **root directory** of the project (`train_route_planner/`).
+Execute the scripts in the following order. All commands should be run from the **root directory** of the project (`train_route_planner/`).
 
 ### Step 1: Generate the Spatial Graph
-Before running any algorithms, you must generate the nodes and edges for the German railway network. This script processes the raw CSV, calculates geographical distances, and creates a sparse graph.
+Before running any algorithms, generate the nodes and edges for the German railway network. This script processes the raw CSV, calculates geographical distances, and creates a sparse graph.
 
     python src/generator.py
 
@@ -68,4 +68,4 @@ To measure the empirical time complexity across 5 different input sizes (V = 100
 * **Breadth-First Search (Deque):** `O(V + E)` — Optimizes for minimum hops. Strictly linear and faster as it ignores edge weights.
 
 ## 👤 Author
-* **[Nama Lengkap Kamu]** - Sole Contributor (Full Project Lifecycle: Design, Prove, Build, Measure).
+* **Muhammad Irsyad Habibi** - Sole Contributor (Full Project Lifecycle: Design, Prove, Build, Measure).
